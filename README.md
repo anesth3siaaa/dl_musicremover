@@ -3,4 +3,5 @@ Have you also had it with Deadlock's respawn jingles (the one that plays when yo
 
 Sound Remover aims to soothe your music connoisseur nerves so that you (hopefully) never have to listen to two pieces of media at once.
 
-AI tools (claude) were used to code the mod, with testing from a human. All visible assets (mainly just the logo) is made by a human
+AI tools (claude) were used to code the mod, with testing from a human. All visible assets (mainly just the logo (and this applies to GameBanana only)) is made by a human
+
