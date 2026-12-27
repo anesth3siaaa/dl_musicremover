@@ -1,0 +1,4 @@
+build/
+extracted/
+*.vpk
+*.zip
